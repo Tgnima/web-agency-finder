@@ -1,0 +1,24 @@
+# Dépendances (réinstallées dans le build)
+node_modules
+
+# Dossiers Next.js
+.next
+.next/cache
+
+# Git & IDE
+.git
+.gitignore
+.vscode
+.idea
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Logs & divers
+*.log
+npm-debug.log*
+.env*.local
+.DS_Store
+Thumbs.db
